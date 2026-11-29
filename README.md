@@ -58,7 +58,7 @@
 
 <p align="center">
   <a href="https://ojas-srivastava.vercel.app/">
-    <img src="./assets/portfolio.svg?v=37128149" alt="Auto-playing tour of ojas-srivastava.vercel.app — home, 60-second brief, experience, projects, live coding stats, milestones and contact" width="100%" />
+    <img src="./assets/portfolio.svg?v=b7227f7b" alt="Auto-playing tour of ojas-srivastava.vercel.app — home, 60-second brief, experience, projects, live coding stats, milestones and contact" width="100%" />
   </a>
 </p>
 
